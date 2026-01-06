@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Poster Galaxie Spirale Nébuleuse | Stellar Prints</title>
+  <meta name="description" content="Page de produit accessible présentant un poster de galaxie et une courte vidéo d’initiation à l’astronomie.">
+  <meta name="theme-color" content="#02030a">
+  <meta name="color-scheme" content="dark light">
+
+  
+  <link rel="stylesheet" href="style.css">
+  <link rel="preload" href="nebuleuse.jpg" as="image">
+</head>
+<body>
+  <a href="#contenu-principal" class="skip-link">Aller au contenu principal</a>
+
+  <header class="site-header">
+    <div class="wrapper header-inner">
+      <div class="brand">
+        <h1>Stellar Prints</h1>
+        <p>
+          Posters de galaxies haute définition
+          <span lang="en">(deep space wall art)</span>
+          pour explorer l’Univers.
+        </p>
+      </div>
+
+      <nav aria-label="Navigation principale" class="main-nav">
+        <ul>
+          <li><a href="#galaxie-produit">Produit</a></li>
+          <li><a href="#video">Vidéo</a></li>
+          <li><a href="#glossaire">Glossaire</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu-principal" class="wrapper">
+    <section id="galaxie-produit" aria-labelledby="titre-produit">
+      <h2 id="titre-produit">Poster « Galaxie Spirale Nébuleuse »</h2>
+
+      <div class="product-grid">
+        <figure>
+          <img
+            src="media/nebuleuse.jpg"
+            width="266"
+            height="189"
+            alt="Poster d'une galaxie spirale bleutée avec un cœur lumineux."
+            decoding="async"
+            fetchpriority="high"
+          >
+          <figcaption>
+            Représentation d’une galaxie spirale vue de dessus, avec de nombreux bras et nuages de gaz.
+          </figcaption>
+        </figure>
+
+        <div class="product-info">
+          <p class="price"><span class="sr-only">Prix&nbsp;:</span> 39,90&nbsp;€</p>
+
+          <p>
+            Ce poster met en avant une galaxie spirale typique. Les bras sont riches en
+            <abbr title="régions de formation d’étoiles">nébuleuses</abbr>
+            et en amas d’étoiles jeunes, ce qui donne un rendu détaillé et lumineux.
+          </p>
+
+          <h3>Caractéristiques</h3>
+          <dl>
+            <dt>Dimensions</dt>
+            <dd>50 × 70 <abbr title="centimètres">cm</abbr></dd>
+
+            <dt>Finition</dt>
+            <dd>Papier d’art 250 <abbr title="grammes par mètre carré">g/m²</abbr>, surface mate.</dd>
+
+            <dt>Type de galaxie</dt>
+            <dd>Galaxie spirale avec noyau brillant et bras bien définis.</dd>
+
+            <dt>Public conseillé</dt>
+            <dd>Passionnés d’astronomie, élèves du collège au lycée, clubs d’astronomie.</dd>
+          </dl>
+
+          <h3>Informations environnementales</h3>
+          <dl>
+            <dt>Impact <abbr title="dioxyde de carbone">CO₂</abbr></dt>
+            <dd>Environ 1,2&nbsp;kg par poster imprimé.</dd>
+
+            <dt>Consommation d’eau</dt>
+            <dd>Environ 8 <abbr title="litres">L</abbr> lors du processus d’impression.</dd>
+
+            <dt>Produits chimiques</dt>
+            <dd>Encres sans solvant, niveau d’émission classé « faible ».</dd>
+          </dl>
+
+          <p class="meta">Les valeurs ci-dessus sont des estimations moyennes pour un tirage unique.</p>
+
+          <button type="button" class="btn-primary">Ajouter au panier</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="video" aria-labelledby="titre-video">
+      <h2 id="titre-video">Vidéo&nbsp;: Comprendre les galaxies en 3&nbsp;minutes</h2>
+      <p>
+        Cette courte vidéo explique la différence entre galaxies spirales, elliptiques et irrégulières.
+      </p>
+
+      <div class="video-wrapper">
+        <video
+          controls
+          preload="metadata"
+          playsinline
+          poster="media/nebuleuse.jpg"
+          aria-describedby="sous-titre-video"
+        >
+          <source src="media/galaxies-intro.mp4" type="video/mp4">
+        </video>
+      </div>
+
+      <p id="sous-titre-video">
+        Sous-titres disponibles en français pour les personnes sourdes ou malentendantes.
+      </p>
+    </section>
+
+    <section id="glossaire" aria-labelledby="titre-glossaire">
+      <h2 id="titre-glossaire">Glossaire de la fiche produit</h2>
+
+      <dl>
+        <dt><abbr title="centimètres">cm</abbr></dt>
+        <dd>Unité de longueur utilisée pour indiquer la taille du poster.</dd>
+
+        <dt><abbr title="grammes par mètre carré">g/m²</abbr></dt>
+        <dd>Indique l’épaisseur du papier. Plus la valeur est élevée, plus le papier est rigide.</dd>
+
+        <dt><abbr title="dioxyde de carbone">CO₂</abbr></dt>
+        <dd>Gaz à effet de serre émis lors de la production et du transport du poster.</dd>
+
+        <dt><abbr title="litres">L</abbr></dt>
+        <dd>Unité de volume utilisée pour la quantité d’eau consommée.</dd>
+      </dl>
+    </section>
+
+    <section id="contact" aria-labelledby="titre-contact">
+  <h2 id="titre-contact">Contact</h2>
+  <p>Une question sur ce poster ou sur une autre galaxie&nbsp;? Envoyez-nous un message.</p>
+
+  <form id="contact-form" action="#" method="post">
+
+    <div>
+      <label for="nom">Nom complet</label>
+      <input id="nom" name="nom" type="text" autocomplete="name" required>
+    </div>
+
+    <div>
+      <label for="email">Adresse e-mail</label>
+      <input id="email" name="email" type="email" autocomplete="email" required>
+    </div>
+
+    <div>
+      <label for="telephone">Numéro de téléphone</label>
+      <input
+        id="telephone"
+        name="telephone"
+        type="tel"
+        autocomplete="tel"
+        placeholder="06 12 34 56 78"
+        pattern="[0-9\s+]{10,15}"
+        required
+      >
+    </div>
+
+    <div>
+      <label for="naissance">Date de naissance</label>
+      <input
+        id="naissance"
+        name="naissance"
+        type="date"
+        required
+      >
+    </div>
+
+    <div>
+      <label for="horaire">Plage horaire de contact</label>
+      <select id="horaire" name="horaire" required>
+        <option value="">-- Choisissez une plage horaire --</option>
+        <option value="matin">Matin (8h – 12h)</option>
+        <option value="apres-midi">Après-midi (12h – 17h)</option>
+        <option value="soir">Soir (17h – 20h)</option>
+      </select>
+    </div>
+
+    <div>
+      <label for="sujet">Sujet</label>
+      <input id="sujet" name="sujet" type="text" required>
+    </div>
+
+    <div>
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="6" required></textarea>
+    </div>
+
+    <button type="submit" class="btn-primary">Envoyer le message</button>
+
+  </form>
+</section>
+</main>
+
+<dialog id="popup-confirmation" aria-labelledby="popup-title">
+  <h2 id="popup-title">Message envoyé</h2>
+  <p>Merci ! Ton message a bien été pris en compte.</p>
+  <form method="dialog">
+    <button class="btn-primary">OK</button>
+  </form>
+</dialog>
+
+<script src="script.js" defer></script>
+
+
+
+  <footer class="site-footer">
+  <div class="wrapper">
+    <nav aria-label="Navigation du pied de page">
+      <ul class="footer-nav">
+        <li><a href="apropos.html">À propos</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#galaxie-produit">Produit</a></li>
+        <li><a href="#glossaire">Glossaire</a></li>
+      </ul>
+    </nav>
+
+    <p>&copy; 2025 Stellar Prints. Tous droits réservés.</p>
+  </div>
+</footer>
+</body>
+</html>
